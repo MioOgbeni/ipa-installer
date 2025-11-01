@@ -1,0 +1,31 @@
+{
+  "recommendations": [
+    // Node.js development
+    "dbaeumer.vscode-eslint",
+    "christian-kohler.npm-intellisense",
+    "eg2.vscode-npm-script",
+    
+    // Git and version control
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    
+    // Docker
+    "ms-azuretools.vscode-docker",
+    
+    // Terraform
+    "hashicorp.terraform",
+    
+    // Markdown
+    "yzhang.markdown-all-in-one",
+    "davidanson.vscode-markdownlint",
+    
+    // NVM Support
+    "henoc.svelte-pug",
+    "ahadcove.vscode-nvmrc",
+    
+    // General utilities
+    "editorconfig.editorconfig",
+    "ms-vscode.vscode-json-pack",
+    "redhat.vscode-yaml"
+  ]
+}

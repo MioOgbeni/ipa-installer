@@ -25,7 +25,8 @@ iOS Device → Install Link → OTA Manifest → S3 Files → Install App
 - **Heroku Account** - For hosting
 - **GitHub Account** - For CI/CD automation
 - **Terraform Cloud Account** - For secure state storage (free)
-- **Node.js 18+** - For local development
+- **Node.js 18.20.5** - For local development (managed via NVM)
+- **NVM (Node Version Manager)** - For consistent Node.js versions across environments
 
 ## 🚀 Quick Start (3 Steps)
 
@@ -109,15 +110,39 @@ ipa-installer/
 
 ## 🔧 Local Development
 
+### Setup with NVM (Recommended)
+
+This project uses NVM to ensure consistent Node.js versions. See [NVM_SETUP.md](NVM_SETUP.md) for detailed instructions.
+
 ```bash
+# Install NVM (if not already installed)
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.0/install.sh | bash
+
+# Clone repository
 git clone <your-fork>
 cd ipa-installer
-npm install
-cp .env.example .env
-# Edit .env with your credentials
 
+# Install and use the correct Node.js version
+nvm install  # Installs Node.js 18.20.5 from .nvmrc
+nvm use      # Activates Node.js 18.20.5
+
+# Install dependencies
+npm install
+
+# Setup environment
+cp .env.example .env
+# Edit .env with your AWS and app credentials
+
+# Start development server
 npm run dev
 # Access at http://localhost:3000
+```
+
+### Verify Node Version
+
+```bash
+node --version  # Should show v18.20.5
+which node      # Should point to ~/.nvm/versions/node/v18.20.5/bin/node
 ```
 
 ## �� API Endpoints
@@ -145,7 +170,9 @@ npm run dev
 
 ## 📚 Documentation
 
+- **[NVM_SETUP.md](NVM_SETUP.md)** - Node Version Manager setup and usage
 - **[TERRAFORM_CLOUD_SETUP.md](TERRAFORM_CLOUD_SETUP.md)** - Terraform Cloud setup (5 minutes)
+- **[CONVENTIONAL_COMMITS.md](CONVENTIONAL_COMMITS.md)** - Commit message guidelines
 - **[GITHUB_ACTIONS.md](GITHUB_ACTIONS.md)** - Complete setup guide
 - **[ARCHITECTURE.md](ARCHITECTURE.md)** - System architecture
 - **[TERRAFORM_STATE_SOLUTION.md](TERRAFORM_STATE_SOLUTION.md)** - Why Terraform Cloud
