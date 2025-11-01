@@ -1,0 +1,2 @@
+# npm test
+echo "Pre-commit hook - Add your checks here (linting, tests, etc.)"
