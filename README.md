@@ -168,3 +168,35 @@ ISC
 **Built with ❤️ using Node.js, Express, AWS S3, Docker, and GitHub Actions**
 
 *For detailed setup instructions, see [GITHUB_ACTIONS.md](GITHUB_ACTIONS.md)*
+
+## Features
+
+- 📱 Upload IPA files via drag-and-drop web interface
+- 📦 Store IPA files securely in AWS S3
+- 🔗 Generate iOS installation manifests (plist) automatically
+- 🌐 Over-the-Air (OTA) installation support for iOS devices
+- 🐳 Containerized deployment on Heroku
+- 🏗️ Infrastructure as Code with Terraform
+- 🔄 Automated CI/CD with GitHub Actions
+- ✅ Conventional Commits enforcement with pre-commit hooks
+
+## Development Guidelines
+
+### Commit Message Format
+
+This project uses [Conventional Commits](https://www.conventionalcommits.org/) to maintain a clean and semantic commit history. All commit messages are validated automatically using commitlint.
+
+**Format**: `<type>[optional scope]: <description>`
+
+**Example**: `feat(upload): add support for multiple IPA files`
+
+See [CONVENTIONAL_COMMITS.md](CONVENTIONAL_COMMITS.md) for detailed guidelines and examples.
+
+**Common types**: 
+- `feat`: New feature
+- `fix`: Bug fix
+- `docs`: Documentation
+- `ci`: CI/CD changes
+- `chore`: Maintenance
+
+## Prerequisites
