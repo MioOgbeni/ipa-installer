@@ -1,0 +1,6 @@
+# Example terraform.tfvars file
+# Copy this file to terraform.tfvars and customize the values
+
+aws_region   = "eu-north-1"
+project_name = "ipa-installer"
+environment  = "production"
